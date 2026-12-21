@@ -1,0 +1,113 @@
+---
+import { getLangFromUrl } from '../../i18n/ui';
+const lang = getLangFromUrl(Astro.url);
+// Fecha de entrada en vigor de esta versión. Se actualiza en cada cambio de la política.
+const vigente = { es: '21 de diciembre de 2026', en: 'December 21, 2026' };
+---
+{lang === 'es' ? (
+  <>
+    <section class="phead"><div class="wrap">
+      <div class="eyebrow2">Política de privacidad</div>
+      <h1>Política de privacidad de QPulso</h1>
+    </div></section>
+
+    <section class="sec legal"><div class="wrap">
+      <p>QPulso (<a href="https://qpulso.quantixanalitic.com">qpulso.quantixanalitic.com</a>) es una plataforma de inteligencia de mercado para marcas, importadores y concesionarios de vehículos en Colombia. La opera Quantix Analitic S.A.S. (NIT 902045108-2, Cra. 10b #134a-35, Bogotá D.C., Colombia), que es la responsable del tratamiento de los datos que se describen aquí. Contacto de privacidad: <a href="mailto:info@quantixanalitic.com">info@quantixanalitic.com</a> · WhatsApp +57 316 474 9204.</p>
+
+      <h2>1. Datos de las cuentas de usuario</h2>
+      <p>QPulso es una herramienta para empresas. Cada empresa cliente recibe cuentas para sus usuarios. Guardamos el nombre, el correo, la empresa y el rol de cada usuario, y un registro de auditoría de sus ingresos y de las consultas a la información privada de su empresa. Los usuarios entran con su usuario y contraseña de QPulso; nunca inician sesión con Facebook ni con Instagram.</p>
+
+      <h2>2. Información propia de cada cliente</h2>
+      <p>Lo que cada empresa cliente sube o registra en QPulso (por ejemplo, sus precios, sus ventas o las personas interesadas que registra en ferias) es de ese cliente: el cliente es el responsable y Quantix Analitic actúa como encargada, solo para prestar el servicio. Esa información está aislada por cliente y nunca se muestra a otros clientes. Quantix solo la consulta cuando el cliente autoriza un acceso de soporte, y ese acceso queda registrado.</p>
+
+      <h2>3. Datos que recibimos de Meta (Instagram)</h2>
+      <p>QPulso usa la API Graph oficial de Instagram, desde la cuenta profesional de Quantix Analitic (@quantixanalitic). Las consultas las hace nuestro servidor; los usuarios de QPulso no conectan ninguna cuenta de Facebook ni de Instagram. Leemos:</p>
+      <ul>
+        <li><strong>Cuentas profesionales públicas de las marcas de vehículos</strong> (Business Discovery): el número de seguidores y las publicaciones de esas cuentas, con su fecha, su formato, su texto, el número de me gusta y de comentarios y su enlace. Cada publicación se mide durante 35 días. No leemos los comentarios ni quién los escribe.</li>
+        <li><strong>Hashtags de marcas y modelos</strong> (búsqueda de hashtags, Instagram Public Content Access): de una lista fija de hashtags, por debajo del límite de 30 hashtags distintos cada 7 días, solo el identificador de cada publicación, su formato, su fecha, el número de me gusta y de comentarios y su enlace. No pedimos ni guardamos el texto de esas publicaciones, y no guardamos el nombre de usuario de quien publica.</li>
+      </ul>
+      <p><strong>Para qué los usamos.</strong> Para mostrar a las empresas clientes cifras agregadas de su marca y de sus competidores: seguidores, publicaciones, interacción media y las publicaciones con más interacción, cada una con un enlace a la publicación original en Instagram.</p>
+      <p><strong>Lo que no hacemos.</strong> No comentamos, no damos me gusta ni interactuamos con las publicaciones; no contactamos a quienes publican; no armamos perfiles de personas; no vendemos estos datos, no los usamos para publicidad y no los usamos para entrenar modelos de inteligencia artificial.</p>
+
+      <h2>4. Dónde se guardan y con quién se comparten</h2>
+      <p>Los datos se alojan en Microsoft Azure, en la región Central US (Estados Unidos), por lo que hay una transferencia internacional de datos. Viajan cifrados (HTTPS). Además de Microsoft Azure, procesan datos, como encargados y solo para prestar el servicio:</p>
+      <ul>
+        <li><strong>Anthropic</strong> (Estados Unidos), que procesa el texto de las conversaciones con Qpasa, el asistente de QPulso. Esas conversaciones pueden incluir las cifras que muestra QPulso, entre ellas las de Instagram.</li>
+        <li><strong>Microsoft Azure OpenAI</strong>, que transcribe la voz cuando el usuario le dicta a Qpasa y lee en voz alta sus respuestas. El audio no se guarda.</li>
+      </ul>
+      <p>También compartimos datos con las autoridades, cuando lo exija la ley o una orden de autoridad competente. Fuera de eso, no compartimos los datos con terceros.</p>
+
+      <h2>5. Cuánto tiempo los conservamos</h2>
+      <p>Conservamos las cifras de Instagram mientras QPulso presta el servicio, salvo que se pida su eliminación como se explica abajo. Los datos de las cuentas de usuario y de cada cliente se conservan mientras su servicio esté activo y por el tiempo adicional que exija la ley.</p>
+
+      <h2 id="eliminacion">6. Cómo pedir la eliminación de datos</h2>
+      <p>Cualquier persona o marca puede pedir que borremos de QPulso los datos de una publicación o de una cuenta de Instagram, y cualquier usuario puede pedir que borremos su cuenta. Escriba a <a href="mailto:info@quantixanalitic.com?subject=Eliminaci%C3%B3n%20de%20datos%20de%20QPulso">info@quantixanalitic.com</a> con el asunto «Eliminación de datos de QPulso» e incluya el enlace a la publicación, el nombre de la cuenta o el correo de su usuario. Borramos esos datos en un plazo máximo de quince (15) días hábiles y le confirmamos por correo cuando esté hecho.</p>
+
+      <h2>7. Sus derechos</h2>
+      <p>Según la Ley 1581 de 2012 y sus decretos, usted puede conocer, actualizar y corregir sus datos; pedir prueba de la autorización que dio; saber cómo se han usado; revocar la autorización o pedir que se borren, cuando no haya un deber legal o contractual de conservarlos; y presentar quejas ante la Superintendencia de Industria y Comercio. Para ejercerlos, escriba a <a href="mailto:info@quantixanalitic.com">info@quantixanalitic.com</a>. Las consultas se responden en un máximo de diez (10) días hábiles y los reclamos en un máximo de quince (15) días hábiles.</p>
+
+      <h2>8. Cambios a esta política</h2>
+      <p>Si cambiamos esta política, publicaremos la nueva versión en esta página con su fecha de entrada en vigor.</p>
+
+      <p class="vigencia">Versión vigente desde el {vigente.es}.</p>
+    </div></section>
+  </>
+) : (
+  <>
+    <section class="phead"><div class="wrap">
+      <div class="eyebrow2">Privacy policy</div>
+      <h1>QPulso privacy policy</h1>
+    </div></section>
+
+    <section class="sec legal"><div class="wrap">
+      <p>QPulso (<a href="https://qpulso.quantixanalitic.com">qpulso.quantixanalitic.com</a>) is a market-intelligence platform for vehicle brands, importers and dealers in Colombia. It is operated by Quantix Analitic S.A.S. (tax ID 902045108-2, Cra. 10b #134a-35, Bogotá D.C., Colombia), which is the controller of the data described here. Privacy contact: <a href="mailto:info@quantixanalitic.com">info@quantixanalitic.com</a> · WhatsApp +57 316 474 9204.</p>
+
+      <h2>1. User account data</h2>
+      <p>QPulso is a tool for businesses. Each client company receives accounts for its users. We store each user's name, email address, company and role, and an audit log of their sign-ins and of their access to their company's private information. Users sign in with their QPulso user name and password; they never sign in with Facebook or Instagram.</p>
+
+      <h2>2. Each client's own information</h2>
+      <p>What each client company uploads or records in QPulso (for example its prices, its sales, or the prospects it registers at trade shows) belongs to that client: the client is the controller and Quantix Analitic acts as a processor, only to provide the service. That information is isolated per client and is never shown to other clients. Quantix only accesses it when the client authorizes a support session, and that access is logged.</p>
+
+      <h2>3. Data we receive from Meta (Instagram)</h2>
+      <p>QPulso uses the official Instagram Graph API, from Quantix Analitic's own Instagram professional account (@quantixanalitic). The queries are made by our server; QPulso users do not connect any Facebook or Instagram account. We read:</p>
+      <ul>
+        <li><strong>Public professional accounts of vehicle brands</strong> (Business Discovery): the follower count and the posts of those accounts, with their date, format, text, like and comment counts and link. Each post is measured for 35 days. We do not read comments or who wrote them.</li>
+        <li><strong>Brand and model hashtags</strong> (Hashtag Search, Instagram Public Content Access): for a fixed list of hashtags, below the limit of 30 unique hashtags every 7 days, only each post's ID, format, date, like and comment counts and link. We do not request or store the text of those posts, and we do not store the username of the person who posted.</li>
+      </ul>
+      <p><strong>What we use it for.</strong> To show client companies aggregated figures about their brand and their competitors: followers, posts, average engagement and the posts with the most engagement, each with a link to the original post on Instagram.</p>
+      <p><strong>What we do not do.</strong> We do not comment on, like or otherwise interact with posts; we do not contact the people who posted; we do not build profiles of individuals; we do not sell this data, use it for advertising or use it to train artificial intelligence models.</p>
+
+      <h2>4. Where it is stored and who it is shared with</h2>
+      <p>Data is hosted on Microsoft Azure, in the Central US region (United States), so there is an international data transfer. It travels encrypted (HTTPS). Besides Microsoft Azure, the following process data as processors, only to provide the service:</p>
+      <ul>
+        <li><strong>Anthropic</strong> (United States), which processes the text of conversations with Qpasa, QPulso's assistant. Those conversations may include the figures QPulso shows, including Instagram figures.</li>
+        <li><strong>Microsoft Azure OpenAI</strong>, which transcribes voice when a user dictates to Qpasa and reads its replies aloud. The audio is not stored.</li>
+      </ul>
+      <p>We also share data with authorities when required by law or by an order of a competent authority. Other than that, we do not share the data with third parties.</p>
+
+      <h2>5. How long we keep it</h2>
+      <p>We keep Instagram figures while QPulso provides the service, unless their deletion is requested as explained below. User account data and each client's data are kept while their service is active and for any additional period required by law.</p>
+
+      <h2 id="eliminacion">6. How to request data deletion</h2>
+      <p>Any person or brand can ask us to delete from QPulso the data of an Instagram post or account, and any user can ask us to delete their account. Write to <a href="mailto:info@quantixanalitic.com?subject=QPulso%20data%20deletion">info@quantixanalitic.com</a> with the subject "QPulso data deletion" and include the link to the post, the account name or your user's email address. We delete that data within fifteen (15) business days at most and confirm by email when it is done.</p>
+
+      <h2>7. Your rights</h2>
+      <p>Under Colombian Law 1581 of 2012 and its decrees, you may access, update and correct your data; request proof of the consent you gave; be informed of how it has been used; withdraw your consent or request its deletion, where there is no legal or contractual duty to keep it; and file complaints with the Superintendence of Industry and Commerce (SIC). To exercise them, write to <a href="mailto:info@quantixanalitic.com">info@quantixanalitic.com</a>. Inquiries are answered within ten (10) business days and claims within fifteen (15) business days. The Spanish version prevails in case of discrepancy.</p>
+
+      <h2>8. Changes to this policy</h2>
+      <p>If we change this policy, we will publish the new version on this page with its effective date.</p>
+
+      <p class="vigencia">Version effective {vigente.en}.</p>
+    </div></section>
+  </>
+)}
+
+<style>
+  .legal .wrap > * { max-width: 820px; }
+  .legal h2 { font-size: 20px; margin: 30px 0 10px; }
+  .legal p, .legal li { font-size: 16px; line-height: 1.65; color: var(--ink, #1f2d3a); }
+  .legal ul { padding-left: 22px; margin: 0 0 12px; }
+  .legal li { margin-bottom: 6px; }
+  .legal a { color: var(--teal-d); }
+  .legal .vigencia { margin-top: 30px; font-size: 14px; color: var(--mute); }
+</style>
