@@ -27,4 +27,4 @@ No se enlaza desde el menú ni desde el pie, igual que `/privacidad/calendario`.
 
 ## SHA del merge a main
 
-Pendiente.
+`34f2041` (PR #7), 2026-12-21. Desplegado y comprobado en https://www.quantixanalitic.com/privacidad/qpulso el mismo día. La URL quedó registrada en la app QPulso de Meta para el App Review de qpulso#66.
